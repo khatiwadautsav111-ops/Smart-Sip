@@ -6,7 +6,7 @@ SmartSip is a student project focused on developing a smart reusable water bottl
 
 The project combines a physical bottle concept with a digital companion application. The current deliverable is a front-end prototype demonstrating the main user interactions.
 
----
+--
 
 ## 👥 Project Team
 
